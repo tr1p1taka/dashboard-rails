@@ -1,0 +1,7 @@
+<h1>Statistiques</h1>
+
+<ul>
+  <% @stats.each do |stat| %>
+    <li><%= stat.label %> : <%= stat.value %></li>
+  <% end %>
+</ul>
